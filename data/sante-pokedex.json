@@ -1,12 +1,12 @@
 {
   "version": "5.8",
-  "checked_at": "2026-11-30T20:33:36.607668+00:00",
+  "checked_at": "2026-12-02T05:03:56.495160+00:00",
   "catalogue_status": "ok",
   "news_status": "ok",
   "news_mode": "metadata_only",
   "news_articles_downloaded": 0,
   "new_species_verification": "pokeapi",
-  "priority_announcements": 37,
+  "priority_announcements": 38,
   "sitemaps_read": 3,
   "sitemap_response_types": {
     "xml_ok": 3,

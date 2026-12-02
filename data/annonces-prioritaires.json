@@ -1,7 +1,7 @@
 {
   "version": "5.8",
-  "checked_at": "2026-11-30T20:33:36.519882+00:00",
-  "announcement_count": 37,
+  "checked_at": "2026-12-02T05:03:56.407362+00:00",
+  "announcement_count": 38,
   "announcements": [
     {
       "title": "See The New Trailer For Pokemon Winds And Pokemon Waves Coming To Nintendo Switch 2",
@@ -10,6 +10,18 @@
       "sitemap_lastmod": "2026-10-09T18:34:24.579Z",
       "priority_score": 235,
       "announcement_category": "generation_10_news",
+      "inspection_status": "metadata_only",
+      "title_signal_only": true,
+      "verified_new_species": false,
+      "name_candidates_for_review": []
+    },
+    {
+      "title": "Topple The Secret Agent Pokemon During Gigantamax Inteleon Max Battle Day",
+      "url": "https://www.pokemon.com/us/news/topple-the-secret-agent-pokemon-during-gigantamax-inteleon-max-battle-day",
+      "published_at": null,
+      "sitemap_lastmod": "2026-11-23T21:28:32.203Z",
+      "priority_score": 175,
+      "announcement_category": "new_form_or_mega",
       "inspection_status": "metadata_only",
       "title_signal_only": true,
       "verified_new_species": false,
