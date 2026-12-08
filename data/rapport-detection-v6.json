@@ -1,6 +1,6 @@
 {
   "version": "6.2",
-  "checked_at": "2026-12-07T21:03:52.587321+00:00",
+  "checked_at": "2026-12-08T19:50:12.664859+00:00",
   "sources": {
     "nouveautes-pokemon.json": {
       "exists": true,
@@ -12,14 +12,14 @@
     },
     "historique-actualites.json": {
       "exists": true,
-      "articles": 2181
+      "articles": 2182
     },
     "official-news-review.json": {
       "exists": true,
       "articles": 0
     }
   },
-  "articles_analyzed": 2181,
+  "articles_analyzed": 2182,
   "excluded_product_event_articles": 1019,
   "pattern_matches": 0,
   "existing_species_matches": 0,
