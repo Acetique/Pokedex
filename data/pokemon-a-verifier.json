@@ -1,9 +1,9 @@
 {
   "version": "6.2",
-  "checked_at": "2026-12-16T03:15:51.808170+00:00",
+  "checked_at": "2026-12-16T18:28:04.518183+00:00",
   "method": "multi_name_official_announcement_contextual_detection",
   "known_species_count": 1875,
-  "articles_analyzed": 2195,
+  "articles_analyzed": 2196,
   "candidate_count": 0,
   "pending_review_count": 0,
   "manually_validated_count": 0,
