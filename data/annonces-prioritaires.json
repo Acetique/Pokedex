@@ -1,6 +1,6 @@
 {
   "version": "5.8",
-  "checked_at": "2026-12-24T15:09:48.328493+00:00",
+  "checked_at": "2026-12-25T15:16:58.991358+00:00",
   "announcement_count": 38,
   "announcements": [
     {
@@ -20,7 +20,7 @@
       "url": "https://www.pokemon.com/us/news/topple-the-secret-agent-pokemon-during-gigantamax-inteleon-max-battle-day",
       "published_at": null,
       "sitemap_lastmod": "2026-11-23T21:28:32.203Z",
-      "priority_score": 175,
+      "priority_score": 155,
       "announcement_category": "new_form_or_mega",
       "inspection_status": "metadata_only",
       "title_signal_only": true,
